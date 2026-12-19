@@ -1,6 +1,7 @@
 module(
     name = "com_github_bcsgh_fm_index",
     version = "0.0.1",
+    bazel_compatibility = [">=7.1.0", "<9.0.0"],
 )
 
 git_repository = use_repo_rule("@bazel_tools//tools/build_defs/repo:git.bzl", "git_repository")
