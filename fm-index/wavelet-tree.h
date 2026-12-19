@@ -29,6 +29,7 @@
 #define FM_INDEX_WAVELET_TREE_H_
 
 #include <array>
+#include <cstdint>
 #include <string_view>
 #include <vector>
 
@@ -44,7 +45,7 @@ class WaveletTree {
  private:
   struct Vec {
     std::vector<size_t> pre;
-    std::vector<uint8_t> bits;
+    std::vector<std::uint8_t> bits;
   };
   std::array<Vec, 512 - 1> tree_;
   int step_;
